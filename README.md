@@ -4,14 +4,16 @@
 
 
 [![CI](https://github.com/Pathlyhq/terraform-provider-pathly/actions/workflows/ci.yml/badge.svg)](https://github.com/Pathlyhq/terraform-provider-pathly/actions/workflows/ci.yml)
-[![Powered by Pathly](https://img.shields.io/badge/Powered%20by-Pathly-0B5FFF?style=flat-square)](https://pathlyhq.com)
-[![Website](https://img.shields.io/badge/Website-pathlyhq.com-111827?style=flat-square)](https://pathlyhq.com)
-[![API docs](https://img.shields.io/badge/API-developers-2563eb?style=flat-square)](https://pathlyhq.com/en/developers)
-[![Start free](https://img.shields.io/badge/Solo-start%20free-16a34a?style=flat-square)](https://pathlyhq.com/en/login?mode=signup)
+[![Powered by Pathly](https://img.shields.io/badge/Powered%20by-Pathly-0B5FFF?style=flat-square)](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly)
+[![Website](https://img.shields.io/badge/Website-pathlyhq.com-111827?style=flat-square)](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly)
+[![API docs](https://img.shields.io/badge/API-developers-2563eb?style=flat-square)](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly)
+[![Start free](https://img.shields.io/badge/Solo-start%20free-16a34a?style=flat-square)](https://pathlyhq.com/en/login?mode=signup&utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly)
 
 **To use this provider, you need an API key. Get your free API key by signing up here: [https://pathlyhq.com/en/login?mode=signup&utm_source=github&utm_medium=readme&utm_campaign=signup_cta](https://pathlyhq.com/en/login?mode=signup&utm_source=github&utm_medium=readme&utm_campaign=signup_cta).**
 
-> **Get started in one click.** Create a free account on [Pathly](https://pathlyhq.com) ([sign up](https://pathlyhq.com/en/login?mode=signup&utm_source=github&utm_medium=readme&utm_campaign=signup_cta)), create an API key in the console, then export `PATHLY_API_TOKEN`. This project is the official bridge to [Pathly monitoring](https://pathlyhq.com) — real-browser and HTTP checks for checkout, login and availability, with data hosted in the EU. Full API reference: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers).
+> **Get started in one click.** Create a free account on [Pathly](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly) ([sign up](https://pathlyhq.com/en/login?mode=signup&utm_source=github&utm_medium=readme&utm_campaign=signup_cta)), create an API key in the console, then export `PATHLY_API_TOKEN`. This project is the official bridge to [Pathly monitoring](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly) — real-browser and HTTP checks for checkout, login and availability, with data hosted in the EU. Full API reference: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly).
+
+**Guides:** [Pathly with Terraform](https://pathlyhq.com/en/developers/terraform?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly) · [Try a Flow on your own site, no account needed](https://pathlyhq.com/en/try-flow?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly)
 
 > English is the default / canonical documentation language (Terraform Registry reads this file).
 
@@ -19,7 +21,7 @@ Manage Pathly monitoring as code: scenarios, maintenance windows, outbound
 webhooks and SLA targets. Built with
 [terraform-plugin-framework](https://developer.hashicorp.com/terraform/plugin/framework),
 on top of the public `/v1` API, documented at
-[pathlyhq.com/en/developers](https://pathlyhq.com/en/developers).
+[pathlyhq.com/en/developers](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly).
 
 ```hcl
 terraform {
@@ -313,7 +315,7 @@ on every change.
 2. **Auth** — only `PATHLY_API_TOKEN` in CI (GitHub Actions, GitLab CI, Spacelift, Env0, Scalr). Never commit the key.
 3. **Import existing resources** — use `import` blocks or `terraform import pathly_scenario.name 3f2b8c1e-6d4a-4b7f-9c2e-1a5d8e7f0b34` (the identifier is a UUID; webhooks, maintenance windows, SLA targets, settings). See [`examples/import`](examples/import/).
 4. **Docs** — resource pages under [`docs/`](docs/) are generated for the Registry (`tfplugindocs`). English is canonical on the Registry. Discovery / SEO notes: [`docs/SEO.md`](docs/SEO.md).
-5. **In the Pathly console** — when you create an API key on [pathlyhq.com](https://pathlyhq.com), use this provider for IaC. Developers portal: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers).
+5. **In the Pathly console** — when you create an API key on [pathlyhq.com](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly), use this provider for IaC. Developers portal: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly).
 
 
 ## Related packages
@@ -326,10 +328,10 @@ on every change.
 | [pathly-ansible](https://github.com/pathlyhq/pathly-ansible) | Ansible |
 | [pathly-sdk-go](https://github.com/pathlyhq/pathly-sdk-go) | Go SDK |
 | [pathly-sdk-python](https://github.com/pathlyhq/pathly-sdk-python) | Python SDK |
-| [Pathly product](https://pathlyhq.com) | [Pathly monitoring](https://pathlyhq.com) |
+| [Pathly product](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly) | [Pathly monitoring](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly) |
 ## About Pathly
 
-[Pathly](https://pathlyhq.com) is synthetic monitoring for agencies and e-commerce: replay the customer journey, catch broken checkouts before your clients call, and keep evidence (screenshot, step, runbook) ready for the invoice. Product: [pathlyhq.com](https://pathlyhq.com) · Developers: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers) · Status & pricing: [pathlyhq.com/en/pricing](https://pathlyhq.com/en/pricing).
+[Pathly](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly) is synthetic monitoring for agencies and e-commerce: replay the customer journey, catch broken checkouts before your clients call, and keep evidence (screenshot, step, runbook) ready for the invoice. Product: [pathlyhq.com](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly) · Developers: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly) · Status & pricing: [pathlyhq.com/en/pricing](https://pathlyhq.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=terraform-provider-pathly).
 
 ## Author
 
