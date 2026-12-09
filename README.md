@@ -294,7 +294,7 @@ signed. On HCP, re-run `publish-hcp`: the calls are safe to repeat.
 
 ### Verifying an archive
 
-From the version after v0.1.7, each archive, the checksums file and the manifest
+From v0.1.8, each archive, the checksums file and the manifest
 of a release come with a build provenance attestation, signed through Sigstore and
 stored on this repository. It proves that the file was built by the release
 workflow of this repository, from the commit of the release:
@@ -338,6 +338,6 @@ on every change.
 | | |
 |---|---|
 | **Company** | Pathly |
-| **Author** | Simon Raynaud / keyral |
+| **Author** | Pathly |
 
 See [AUTHORS](AUTHORS).

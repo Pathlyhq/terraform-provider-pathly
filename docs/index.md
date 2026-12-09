@@ -109,6 +109,6 @@ precedence over the attributes of the block.
 | | |
 |---|---|
 | **Company** | Pathly |
-| **Author** | Simon Raynaud / keyral |
+| **Author** | Pathly |
 
 See [AUTHORS](../AUTHORS).

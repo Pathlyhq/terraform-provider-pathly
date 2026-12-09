@@ -110,4 +110,4 @@ Use this before every public version. Detail lives in the root README
 
 ## Author
 
-Pathly · Simon Raynaud / keyral
+Pathly
