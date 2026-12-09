@@ -1,6 +1,6 @@
 // Provider Terraform pour Pathly.
 //
-// Company: Pathly. Author: Simon Raynaud / keyral.
+// Company and author: Pathly.
 //
 // Compilation locale, puis déclaration dans ~/.terraformrc via un
 // dev_overrides : voir README.md.

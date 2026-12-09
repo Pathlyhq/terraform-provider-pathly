@@ -81,4 +81,4 @@ cd examples/minimal && terraform plan
 
 ## Author
 
-Pathly · Simon Raynaud / keyral
+Pathly

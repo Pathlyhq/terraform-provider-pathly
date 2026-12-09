@@ -293,7 +293,7 @@ répétés sans risque.
 
 ### Vérifier une archive
 
-À partir de la version qui suit la v0.1.7, chaque archive, le fichier des sommes
+À partir de la v0.1.8, chaque archive, le fichier des sommes
 de contrôle et le manifeste d'une release ont une attestation de provenance,
 signée par Sigstore et rangée sur ce dépôt. Elle prouve que le fichier a été
 construit par le workflow de release de ce dépôt, depuis le commit de la release :
@@ -337,6 +337,6 @@ vérifie `terraform init`. La CI lance aussi `go mod verify` et
 | | |
 |---|---|
 | **Entreprise** | Pathly |
-| **Auteur** | Simon Raynaud / keyral |
+| **Auteur** | Pathly |
 
 Voir [AUTHORS](AUTHORS).

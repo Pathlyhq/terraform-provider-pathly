@@ -290,7 +290,7 @@ repetir sin riesgo.
 
 ### Verificar un archivo
 
-A partir de la versión siguiente a la v0.1.7, cada archivo, el fichero de sumas de
+A partir de la v0.1.8, cada archivo, el fichero de sumas de
 verificación y el manifiesto de una release tienen una atestación de procedencia,
 firmada con Sigstore y guardada en este repositorio. Demuestra que el fichero lo
 compiló el workflow de release de este repositorio, desde el commit de la release:
@@ -334,6 +334,6 @@ siendo lo que comprueba `terraform init`. La CI también ejecuta `go mod verify`
 | | |
 |---|---|
 | **Empresa** | Pathly |
-| **Autor** | Simon Raynaud / keyral |
+| **Autor** | Pathly |
 
 Véase [AUTHORS](AUTHORS).
